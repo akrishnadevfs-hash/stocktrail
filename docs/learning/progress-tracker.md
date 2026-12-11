@@ -29,7 +29,7 @@ technology does not count.
 | Skill | Stage | Evidence / notes |
 |---|---|---|
 | Computer and web fundamentals | 2. Learning fundamentals | Phase 0 in progress |
-| Programming fundamentals | 2. Learning fundamentals | Exercise 1 (algorithm in plain English): attempted, revision requested |
+| Programming fundamentals | 2. Learning fundamentals | Exercise 1 (algorithm in plain English): completed after 4 revisions; used named values, conditions, ordering and edge cases |
 | JavaScript | 1. Not started | |
 | TypeScript | 1. Not started | |
 | HTML/CSS | 1. Not started | |
@@ -58,10 +58,11 @@ technology does not count.
 | Topic | Why | First seen |
 |---|---|---|
 | Handling every case in an algorithm (edge cases) | Exercise 1 drafts missed the "shelf not found" case and fixed the requested quantity at 3 | Phase 0, Lesson 1 |
-| Order of overlapping conditions | Exercise 1: "count is 0" checked after "count < 3" | Phase 0, Lesson 1 |
+| Order of overlapping conditions | Exercise 1: "count is 0" checked after "count < 3" (fixed in revision) | Phase 0, Lesson 1 |
+| Case sensitivity of names | Used N and n for the same value; matters in JavaScript | Phase 0, Lesson 1 |
 
 ## Exercise log
 
 | Date | Exercise | Result |
 |---|---|---|
-| 2026-12-11 | P0-L1 Exercise 1: instruct the literal robot | Good structure (find → count → decide). Added "else" and "zero" cases on own initiative. Revision requested: shelf-not-found case, condition order, variable quantity. |
+| 2026-12-11 | P0-L1 Exercise 1: instruct the literal robot | Good structure (find → count → decide). Added "else" and "zero" cases on own initiative. Revised to handle shelf-not-found and model-not-found, fixed condition order, replaced fixed 3 with named quantity r. **Completed.** |

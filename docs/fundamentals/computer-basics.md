@@ -101,6 +101,32 @@ Example from Exercise 1, "Do we have enough iPhone 13s?", must handle:
 
 Unusual situations like the last two are called **edge cases**.
 
+Final version written in Exercise 1:
+
+```
+0. Let r be the number of phones the customer requires.
+1. Search for the shelf.
+   If not found → say "Unavailable".
+   If found → search for model "iPhone 13".
+2. If model not found → say "Unavailable".
+3. If model found → count the phones; call the result n.
+4. If n = 0 → say "Unavailable".
+5. If n is not 0 but less than r → say "Insufficient phones, only n available".
+6. If n >= r → say "Available".
+```
+
+| What it contains | Programming name |
+|---|---|
+| Precise steps | Algorithm |
+| Named values `n`, `r` | Variables |
+| "If… then…" rules | Conditional statements |
+| `=`, `<`, `>=` | Comparison operators |
+| Shelf/model not found, zero stock | Edge cases |
+| Zero checked before "less than r" | Condition ordering: most specific first |
+| Trying several situations, including "exactly enough" | Testing, boundary testing |
+
+Note: in JavaScript, names are **case-sensitive**: `n` and `N` are different.
+
 ### Common beginner mistakes
 
 1. Thinking computers understand what you *mean*. They follow what you *say*.

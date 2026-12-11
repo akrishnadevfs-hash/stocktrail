@@ -42,3 +42,20 @@ A computer checks rules top to bottom and acts on the first one that matches.
 
 **Lesson:** When conditions overlap, put the **most specific** one first
 (count is 0) and the more general one after it (count is less than 3).
+
+---
+
+## 3. Hard-coding a value that should vary (Phase 0, Lesson 1, Exercise 1)
+
+**What happened:** The instructions compared stock against a fixed **3**. For a
+customer wanting 5 with 4 in stock, the robot said "Available", which is wrong.
+A test where the customer wanted 5 and 5 were in stock *passed by luck*,
+hiding the bug.
+
+**Why it happens:** We write the steps for the example in front of us and
+forget that the next customer will be different.
+
+**Lesson:** If a value can change (order quantity, price, product name), give it
+a name (a **variable**) and use the name. Also test more than one situation,
+because one passing test can hide a bug. Fixed by introducing `r`, the required
+quantity.
