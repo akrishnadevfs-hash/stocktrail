@@ -1,0 +1,67 @@
+# Learning Progress Tracker
+
+A skill only moves forward when **you demonstrate it**: explaining it, using it
+in an exercise, or building it into StockTrail. Code that merely *uses* a
+technology does not count.
+
+## Stages
+
+1. Not started
+2. Learning fundamentals
+3. Practising
+4. Implemented in StockTrail
+5. Tested
+6. Deployed
+7. Able to explain independently
+
+## Learner profile
+
+| Item | Value |
+|---|---|
+| Computer | Windows |
+| Time available | ~15 hours per week |
+| Prior experience | Some C++ learned a while ago (basic level) |
+| Note-taking | Learner takes handwritten notes; mentor maintains the docs |
+| Guidance level | **Beginner** (detailed, step-by-step) |
+
+## Skills
+
+| Skill | Stage | Evidence / notes |
+|---|---|---|
+| Computer and web fundamentals | 2. Learning fundamentals | Phase 0 in progress |
+| Programming fundamentals | 2. Learning fundamentals | Exercise 1 (algorithm in plain English): attempted, revision requested |
+| JavaScript | 1. Not started | |
+| TypeScript | 1. Not started | |
+| HTML/CSS | 1. Not started | |
+| React | 1. Not started | |
+| Next.js | 1. Not started | |
+| Node.js | 1. Not started | |
+| Express | 1. Not started | |
+| SQL | 1. Not started | |
+| MySQL | 1. Not started | |
+| Prisma | 1. Not started | |
+| Git | 1. Not started | |
+| GitHub | 1. Not started | |
+| Docker | 1. Not started | |
+| AWS fundamentals | 1. Not started | |
+| AWS services | 1. Not started | |
+| AWS CDK | 1. Not started | |
+| GitHub Actions | 1. Not started | |
+| Testing | 1. Not started | |
+| Security | 1. Not started | |
+| Event-driven architecture | 1. Not started | |
+| Observability | 1. Not started | |
+| System design | 1. Not started | |
+
+## Topics to revisit
+
+| Topic | Why | First seen |
+|---|---|---|
+| Handling every case in an algorithm (edge cases) | Exercise 1 drafts missed the "shelf not found" case and fixed the requested quantity at 3 | Phase 0, Lesson 1 |
+| Order of overlapping conditions | Exercise 1: "count is 0" checked after "count < 3" | Phase 0, Lesson 1 |
+
+## Exercise log
+
+| Date | Exercise | Result |
+|---|---|---|
+| 2026-12-11 | P0-L1 Exercise 1: instruct the literal robot | Good structure (find → count → decide). Added "else" and "zero" cases on own initiative. Revision requested: shelf-not-found case, condition order, variable quantity. |
