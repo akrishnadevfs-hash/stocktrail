@@ -59,3 +59,18 @@ forget that the next customer will be different.
 a name (a **variable**) and use the name. Also test more than one situation,
 because one passing test can hide a bug. Fixed by introducing `r`, the required
 quantity.
+
+---
+
+## 4. Blaming the file instead of the runtime (Phase 0, Lesson 2, Exercise 1)
+
+**What happened:** Asked why code that reads a file works in Node.js but fails
+in the browser, the first answer was that the file was meant for Node and not
+for the browser. The place was right (Node versus browser), but not the reason.
+
+**Why it happens:** The code and the file are what we can see. The runtime
+around them is easy to forget, because it does its work quietly.
+
+**Lesson:** The language is the same everywhere, but the **runtime** decides
+what the code can reach. When code works in one place and fails in another,
+ask: *"Does this kitchen have that tool?"*

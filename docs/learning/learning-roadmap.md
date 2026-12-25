@@ -4,7 +4,8 @@ This is the map of the whole programme. Each phase builds on the one before it,
 like floors of a building, so phases are never skipped.
 
 **Pace:** about 15 hours per week (set 2026-12-11).
-**Current position:** Phase 0, Lesson 1.
+**Current position:** Phase 0, Lesson 3 is next (Lessons 1 and 2 completed;
+paused 2026-12-26).
 
 Legend: ✅ done · 🟡 in progress · ⬜ not started
 
@@ -70,8 +71,8 @@ Legend: ✅ done · 🟡 in progress · ⬜ not started
 
 | | Lesson | Topic |
 |---|---|---|
-| 🟡 | 1 | What is software? Hardware, applications, source code, programming languages, running a program |
-| ⬜ | 2 | Compilers, interpreters and runtimes |
+| ✅ | 1 | What is software? Hardware, applications, source code, programming languages, running a program |
+| ✅ | 2 | Compilers, interpreters and runtimes |
 | ⬜ | 3 | Files, folders, file extensions; installing VS Code |
 | ⬜ | 4 | The terminal: PowerShell basics and navigation |
 | ⬜ | 5 | Running your first program (installing Node.js) |

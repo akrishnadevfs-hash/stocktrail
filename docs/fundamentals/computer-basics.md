@@ -144,3 +144,70 @@ Note: in JavaScript, names are **case-sensitive**: `n` and `N` are different.
 - Programming language = vocabulary and grammar for source code; taken literally.
 - Running a program = instructions carried out in order, using memory
   temporarily and storage permanently.
+
+---
+
+## Lesson 2: Compilers, interpreters and runtimes
+
+### The problem
+
+People write source code, but the processor understands only very simple number
+instructions. Something has to translate.
+
+**Analogy:** a recipe written in Malayalam, and a chef who reads only English.
+
+| | What it does | In the kitchen |
+|---|---|---|
+| **Compiler** | Translates the whole program before it runs | The full recipe is translated first, then handed to the chef |
+| **Interpreter** | Translates while the program runs | Someone stands beside the chef, translating line by line |
+| **Runtime** | Provides everything the program needs while it runs | The kitchen itself: stove, water, tools |
+
+C++ is normally compiled.
+
+### When are mistakes found?
+
+- **Compiler:** while translating, before the program runs at all.
+- **Interpreter:** often only when the program reaches the faulty line.
+
+A compiler catches only some kinds of mistakes:
+
+- **Caught:** broken grammar (a missing bracket) and mixed-up types (text where
+  a number should go).
+- **Missed:** wrong logic. The fixed 3 in Lesson 1's exercise would compile and
+  still give the wrong answer. If the recipe says salt instead of sugar, the
+  translator faithfully translates "salt".
+
+That's why programs still need testing.
+
+### Where JavaScript fits
+
+JavaScript does a bit of both. Its engine starts quickly, like an interpreter,
+then compiles the parts that run often to make them faster. This is called
+**just-in-time (JIT) compilation**.
+
+It checks the grammar of a whole file before running it, but most other
+mistakes appear only when the faulty line runs. TypeScript (Phase 4) adds a
+check before running to catch more of them early.
+
+### JavaScript's two main runtimes
+
+| Runtime | Can do | Example in StockTrail |
+|---|---|---|
+| **Browser** | Change what's on a web page | Show a red low-stock warning |
+| **Node.js** | Read and save files, run servers | Save a daily stock report on the server |
+
+A web page can't freely read files from your computer. This is for safety: any
+website could otherwise take your private files. A page gets a file only when
+you hand it over, such as when you choose a photo to upload.
+
+In a real app the two work together: Node.js checks the stock count and sends
+it to the browser, and the browser shows the warning.
+
+### Summary
+
+- Compiler = translates everything before the program runs.
+- Interpreter = translates as the program runs.
+- Runtime = the kitchen; it decides which tools the code can use.
+- JavaScript's two main runtimes are the browser and Node.js.
+- When code works in one place and fails in another, ask: "Does this kitchen
+  have that tool?"
